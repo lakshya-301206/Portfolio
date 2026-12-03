@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apparel Store — Case Study · Lakshya Garg</title>
+  <meta name="description" content="Apparel Store (YoungWolves): a full-stack B2C e-commerce platform built with React, Node.js, Express.js, MongoDB and Razorpay/Stripe." />
+  <meta name="theme-color" content="#08080a" />
+  <meta property="og:title" content="Apparel Store — Case Study" />
+  <meta property="og:description" content="Full-stack B2C e-commerce platform with Razorpay/Stripe checkout, token-authenticated APIs, React state sync and admin order management." />
+  <meta property="og:image" content="../assets/og.png" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/work.css" />
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body class="case-page" style="--accent:#7c8bff">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress-top" aria-hidden="true"><i id="scrollProgress"></i></div>
+
+  <header class="site-header case-header">
+    <a class="logo" href="../index.html" aria-label="Lakshya Garg — home">LG<span>.</span></a>
+    <nav class="case-header__nav" aria-label="Case navigation">
+      <a class="nav-back" href="../index.html#work"><span aria-hidden="true">←</span> All work</a>
+      <span class="case-header__meta">Case <b>01</b> / 02</span>
+    </nav>
+    <div class="header-actions">
+      <a class="btn btn--sm" href="mailto:lakshyagarg849@gmail.com">Let’s talk</a>
+    </div>
+  </header>
+
+  <main class="case-main">
+    <article>
+      <header class="case-hero">
+        <div class="case-hero__meta">
+          <span>Case study 01 — E-Commerce</span>
+          <span>Live · B2C Platform</span>
+        </div>
+
+        <h1 data-reveal>Apparel <span>Store</span><em>.</em></h1>
+
+        <div class="case-hero__lead">
+          <p class="case-hero__tagline" data-reveal>Commerce, secured.<br />Latency, trimmed.</p>
+          <div data-reveal style="--delay:.08s">
+            <p class="case-hero__summary">A full-stack B2C e-commerce application pairing a responsive React storefront (Context API state management) with a Node.js/Express REST API, dual Razorpay &amp; Stripe payment workflows, and an admin order/catalog panel.</p>
+            <div class="case-hero__links">
+              <a class="btn btn--solid" href="https://youngwolves.vercel.app/" target="_blank" rel="noopener">Visit live site <span aria-hidden="true">↗</span></a>
+              <a class="btn" href="https://github.com/lakshya-301206" target="_blank" rel="noopener">GitHub profile <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+
+        <dl class="case-facts" data-reveal>
+          <div><dt>Role</dt><dd>Full-stack developer</dd></div>
+          <div><dt>Architecture</dt><dd>MERN + Context API</dd></div>
+          <div><dt>Stack</dt><dd><div class="tags"><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MongoDB</span><span>Redis</span></div></dd></div>
+          <div><dt>Payments</dt><dd>Razorpay &amp; Stripe</dd></div>
+        </dl>
+      </header>
+
+      <div class="case-hero" style="padding-top:0" data-reveal>
+        <figure class="case-cover" data-tilt style="margin-top:0">
+          <div class="case-cover__frame">
+            <img src="../assets/projects/apparel-1200.jpg" srcset="../assets/projects/apparel-800.jpg 800w, ../assets/projects/apparel-1200.jpg 1200w" sizes="(max-width: 820px) 100vw, 1200px" alt="YoungWolves Apparel Store desktop storefront" width="1200" height="560" fetchpriority="high" decoding="async" />
+          </div>
+          <figcaption class="case-cover__caption"><span>Storefront — desktop</span><span>YoungWolves / Apparel Store</span></figcaption>
+        </figure>
+      </div>
+
+      <section class="case-section">
+        <div class="case-section__inner case-block">
+          <div class="case-label"><span>01</span> — The brief</div>
+          <div class="case-content" data-reveal>
+            <h2>Fast browsing.<br /><em>Trusted checkout.</em></h2>
+            <p>E-commerce storefronts break down when catalog reads slow down, cart state drifts out of sync with product availability, or payment verification lacks clear auditability. Apparel Store was built to keep browsing crisp while supporting <strong>consistent cart state and verified checkout flows</strong> from cart to order placement.</p>
+            <p>On the operations side, a companion admin panel handles product catalog management and order fulfillment status tracking.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="case-section__inner case-block">
+          <div class="case-label"><span>02</span> — The build</div>
+          <div class="case-content" data-reveal>
+            <h2>Payments, state sync<br /><em>and low-latency caching.</em></h2>
+            <div class="case-list">
+              <div class="case-list__item">
+                <span>01</span>
+                <h3>Dual payment gateways &amp; admin panel</h3>
+                <p>Integrated Razorpay and Stripe into checkout with server verification endpoints and order-status handling, paired with an admin panel for product management and order fulfillment tracking.</p>
+              </div>
+              <div class="case-list__item">
+                <span>02</span>
+                <h3>Token auth &amp; route separation</h3>
+                <p>Separated customer cart/order flows from admin product and order-status routes using token-authenticated API requests across storefront and admin clients.</p>
+              </div>
+              <div class="case-list__item">
+                <span>03</span>
+                <h3>Frontend state &amp; cart synchronization</h3>
+                <p>Synchronized product catalog reads and cart updates with backend order endpoints using React Context state across browsing, cart and checkout.</p>
+              </div>
+              <div class="case-list__item">
+                <span>04</span>
+                <h3>Database &amp; caching layer</h3>
+                <p>Structured MongoDB product and order schemas alongside caching support for frequently accessed catalog queries.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="case-section__inner case-block">
+          <div class="case-label"><span>03</span> — The impact</div>
+          <div class="case-content">
+            <h2>Reported outcomes<br /><em>across conversion and speed.</em></h2>
+            <div class="case-metrics" data-reveal>
+              <div class="case-metric"><strong>+25<em>%</em></strong><span>Reported checkout conversion increase</span></div>
+              <div class="case-metric"><strong>+35<em>%</em></strong><span>Reported user engagement increase</span></div>
+              <div class="case-metric"><strong>-30<em>%</em></strong><span>Reported average response time reduction</span></div>
+              <div class="case-metric"><strong>2</strong><span>Integrated payment gateways</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-section">
+        <div class="case-section__inner case-block">
+          <div class="case-label"><span>04</span> — The interface</div>
+          <div class="case-content">
+            <h2>Editorial storefront,<br /><em>responsive across devices.</em></h2>
+            <p>The React frontend supports multi-criteria product filtering, cart management and checkout across desktop and mobile viewports, keeping catalog discovery straightforward while the backend handles verification and order state.</p>
+            <div class="case-gallery" data-reveal>
+              <figure>
+                <div class="case-gallery__img"><img src="../assets/projects/apparel-1200.jpg" srcset="../assets/projects/apparel-800.jpg 800w, ../assets/projects/apparel-1200.jpg 1200w" sizes="(max-width: 980px) 100vw, 900px" alt="Apparel Store desktop landing page" width="1200" height="560" loading="lazy" decoding="async" /></div>
+                <figcaption>Desktop — storefront</figcaption>
+              </figure>
+              <figure class="case-gallery__mobile">
+                <div class="case-gallery__img"><img src="../assets/projects/apparel-mobile.jpg" alt="Apparel Store mobile layout" width="390" height="625" loading="lazy" decoding="async" /></div>
+                <figcaption>Mobile — responsive layout</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <a class="case-next" href="stsms.html">
+        <div class="case-next__inner">
+          <div>
+            <span class="case-label">Next case study — 02</span>
+            <h2>STSMS <em>· Smart Traffic</em></h2>
+          </div>
+          <span class="case-next__arrow" aria-hidden="true">→</span>
+        </div>
+      </a>
+    </article>
+
+    <footer class="case-footer">
+      <div class="case-footer__inner">
+        <span>© <span id="year">2026</span> Lakshya Garg</span>
+        <a href="../index.html#work">All work</a>
+        <a href="https://github.com/lakshya-301206" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="mailto:lakshyagarg849@gmail.com">Email ↗</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="../js/work.js" defer></script>
+</body>
+</html>
